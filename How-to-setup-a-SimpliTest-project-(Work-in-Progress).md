@@ -1,0 +1,1 @@
+How to setup a SimpliTest project (Work in Progress)
