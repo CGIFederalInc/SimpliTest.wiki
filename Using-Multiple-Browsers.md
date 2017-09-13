@@ -1,7 +1,8 @@
 **Download Drivers:**
-Chrome:  Go to https://code.google.com/p/selenium/wiki/ChromeDriver and download Chrome Drivers
-Internet Explorer:  http://docs.seleniumhq.org/download/
-Phantom JS: http://phantomjs.org/download.html 
+
+Chrome: Go to https://code.google.com/p/selenium/wiki/ChromeDriver and download Chrome Drivers
+Internet Explorer: Go to http://docs.seleniumhq.org/download/ and download Chrome Driver
+Phantom JS: Go to http://phantomjs.org/download.html and download Chrome Driver
 
 **Setup Path:**
 
