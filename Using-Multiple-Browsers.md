@@ -6,7 +6,7 @@ Phantom JS: Go to http://phantomjs.org/download.html and download Chrome Driver
 
 **Setup Path:**
 
-After downloading the drivers, save them in a Folder and add folder to your system path.
+After downloading the drivers, save them in a folder and add folder to your system path.
 
 **Update settings.yml:**
 Go to settings.yml file in Config folder of your project and replace the driver name from selenium to chrome or ie or phantonjs.  
