@@ -1,8 +1,8 @@
 **Download Drivers:**
 
-Chrome: https://code.google.com/p/selenium/wiki/ChromeDriver
+Chrome: https://code.google.com/p/selenium/wiki/ChromeDriver      
 Internet Explorer:http://docs.seleniumhq.org/download/ 
-Phantom JS: http://phantomjs.org/download.html 
+Phantom JS: http://phantomjs.org/download.html            
 Firefox: https://github.com/mozilla/geckodriver/releases 
 
 **Setup Path:**
